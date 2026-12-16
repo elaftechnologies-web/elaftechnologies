@@ -1,7 +1,5 @@
-import HomePreview from "@/components/homes/home";
+import HomeFive from "@/components/homes/home-5";
 
-export default function index() {
-  return (
-    <HomePreview />
-  )
+export default function HomePage() {
+  return <HomeFive />;
 }

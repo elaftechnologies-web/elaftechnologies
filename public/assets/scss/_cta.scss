@@ -319,7 +319,7 @@
 
             &:nth-child(2) {
                 .cool-facts {
-                    background-color: #2F43EC;
+                    background-color: #026CB6;
 
                     @media #{rs.$bp-sm} {
                         border-radius: 0 20px 0 0;
@@ -335,7 +335,7 @@
                 .cool-facts {
                     @media #{rs.$bp-sm} {
                         border-radius: 0 0 0 20px;
-                        background-color: #2F43EC;
+                        background-color: #026CB6;
                     }
 
                     @media #{rs.$bp-lg} {
@@ -348,7 +348,7 @@
             &:last-child {
                 .cool-facts {
                     border-radius: 0 0 20px 20px;
-                    background-color: #2F43EC;
+                    background-color: #026CB6;
 
                     @media #{rs.$bp-sm} {
                         border-radius: 0 0 20px 0;
@@ -357,7 +357,7 @@
 
                     @media #{rs.$bp-lg} {
                         border-radius: 0 20px 20px 0;
-                        background-color: #2F43EC;
+                        background-color: #026CB6;
                     }
                 }
             }

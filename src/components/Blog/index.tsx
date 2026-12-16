@@ -1,22 +1,31 @@
+import { Suspense } from "react";
 import Breadcrumb from "@/common/Breadcrumb";
-import HeaderOne from "@/layouts/headers/HeaderOne"; 
-import CtaHomeOne from "../homes/home-1/CtaHomeOne";
-import FooterOne from "@/layouts/footers/FooterOne";
-import BlogArea from "./BlogArea";
+import HeaderFive from "@/layouts/headers/HeaderFive";
 import Wrapper from "@/layouts/Wrapper";
+import CtaHomeFive from "../homes/home-5/CtaHomeFive";
+import FooterFive from "@/layouts/footers/FooterFive";
+import BlogArea from "./BlogArea";
 
 export default function Blog() {
   return (
     <Wrapper>
-      <HeaderOne />
+      <HeaderFive />
       <div id="smooth-wrapper">
         <div id="smooth-content">
-          <Breadcrumb title="Blog" pageLink="Blog Standard" />
-          <BlogArea />           
-          <CtaHomeOne />
-          <FooterOne />
+          <Breadcrumb title="Engineering Blog" pageLink="Blog" />
+          <Suspense
+            fallback={
+              <div className="container py-5 text-center">
+                Loading blog articles...
+              </div>
+            }
+          >
+            <BlogArea />
+          </Suspense>
+          <CtaHomeFive />
+          <FooterFive />
         </div>
       </div>
     </Wrapper>
-  )
+  );
 }

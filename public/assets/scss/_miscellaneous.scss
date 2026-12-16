@@ -108,7 +108,7 @@
     &:active,
     &:hover,
     &:focus {
-        background-color: var(--Heading);
+        background-color: var(--Accent);
         color: var(--White);
     }
 }
@@ -500,7 +500,7 @@
     .subtitle {
         font-size: 12px;
         font-weight: 500;
-        color: var(--Primary);
+        color: var(--Accent);
         border-radius: 30px;
         background: var(--SecondaryTwo);
         padding: 6px 18px;
@@ -517,8 +517,9 @@
         }
 
         &.text-light {
-            color: var(--White);
-            background: rgba(255, 255, 255, 0.20);
+            color: var(--Gold);
+            background: rgba(251, 185, 17, 0.14);
+            border: 1px solid rgba(251, 185, 17, 0.30);
         }
     }
 

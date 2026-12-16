@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="440" viewBox="0 0 600 440" fill="none">
+  <rect width="600" height="440" rx="20" fill="#0E2554"/>
+  <circle cx="510" cy="90" r="110" fill="#FFFFFF" opacity="0.06"/>
+  <rect x="44" y="44" width="64" height="36" rx="18" fill="#FBB911"/>
+  <text x="76" y="68" font-family="Poppins, Arial, sans-serif" font-size="15" font-weight="700" fill="#071A40" text-anchor="middle">03</text>
+  <text x="44" y="210" font-family="Poppins, Arial, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF">Cloud &amp; Support</text>
+  <text x="44" y="252" font-family="Inter, Arial, sans-serif" font-size="17" fill="#E2E8F0">Monitoring, security audits &amp; scaling</text>
+  <rect x="44" y="310" width="512" height="84" rx="14" fill="#FFFFFF" opacity="0.10"/>
+  <rect x="68" y="336" width="180" height="10" rx="5" fill="#FBB911"/>
+  <rect x="68" y="360" width="320" height="10" rx="5" fill="#FFFFFF" opacity="0.45"/>
+</svg>

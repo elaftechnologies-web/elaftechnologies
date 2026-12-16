@@ -1,215 +1,186 @@
+"use client";
+
+import { useMemo } from "react";
 import Link from "next/link";
+import Image from "next/image";
+import { useSearchParams } from "next/navigation";
+import blog_data from "@/data/blog-data";
+import BlogSidebar from "./BlogSidebar";
 
 export default function BlogArea() {
+  const searchParams = useSearchParams();
+  const activeCategory = (searchParams.get("category") || "").trim();
+  const activeTag = (searchParams.get("tag") || "").trim();
+  const searchQuery = (searchParams.get("q") || "").trim().toLowerCase();
+
+  const filteredPosts = useMemo(() => {
+    return blog_data.filter((post) => {
+      const matchesCategory =
+        !activeCategory || post.category === activeCategory;
+      const matchesTag =
+        !activeTag ||
+        post.tags.some((t) => t.toLowerCase() === activeTag.toLowerCase());
+      const matchesSearch =
+        !searchQuery ||
+        post.title.toLowerCase().includes(searchQuery) ||
+        post.excerpt.toLowerCase().includes(searchQuery) ||
+        post.category.toLowerCase().includes(searchQuery) ||
+        post.author.toLowerCase().includes(searchQuery) ||
+        post.tags.some((t) => t.toLowerCase().includes(searchQuery));
+      return matchesCategory && matchesTag && matchesSearch;
+    });
+  }, [activeCategory, activeTag, searchQuery]);
+
+  const hasActiveFilter = Boolean(activeCategory || activeTag || searchQuery);
+
   return (
     <div className="blog-section">
-      {/* <!-- Divider --> */}
+      {/* Divider */}
       <div className="divider"></div>
 
       <div className="container">
+        {/* Section Intro */}
+        <div className="row justify-content-center mb-5">
+          <div className="col-12 col-lg-8 text-center">
+            <div className="section-heading">
+              <span className="subtitle">Engineering Insights</span>
+              <h2 className="mb-3">
+                Perspectives on Software Architecture &amp; Product Delivery
+              </h2>
+              <p className="mb-0">
+                Deep dives from the Elaf Technologies team on production web
+                systems, offline-first mobile apps, AI automation, and scalable
+                B2B software.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        {hasActiveFilter && (
+          <div className="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4 p-3 rounded-3 bg-secondary">
+            <div className="text-dark">
+              Showing <strong>{filteredPosts.length}</strong>{" "}
+              {filteredPosts.length === 1 ? "article" : "articles"}
+              {activeCategory && (
+                <>
+                  {" "}
+                  in <strong>{activeCategory}</strong>
+                </>
+              )}
+              {activeTag && (
+                <>
+                  {" "}
+                  tagged <strong>#{activeTag}</strong>
+                </>
+              )}
+              {searchQuery && (
+                <>
+                  {" "}
+                  matching <strong>“{searchParams.get("q")}”</strong>
+                </>
+              )}
+            </div>
+            <Link href="/blog" className="text-primary fw-semibold text-decoration-underline">
+              Reset filters
+            </Link>
+          </div>
+        )}
+
         <div className="row g-5 g-md-4 g-xl-5">
           <div className="col-12 col-md-7 col-lg-8">
-            {/* <!-- Blog Standard --> */}
             <div className="d-flex flex-column gap-4 pe-lg-3">
-
-              {/* <!-- Blog Card --> */}
-              <div className="blog-card style-two fadeInUp" data-delay="0.5">
-                <div className="blog-img">
-                  <img src="/assets/img/bg-img/96.jpg" alt="" />
-                </div>
-                <div className="blog-body">
-                  <div className="blog-meta mb-2">
-                    <a href="#" className="post-category">Knowledge</a>
-                    <span className="dot"></span>
-                    <a className="post-date" href="#">27 May, 2025</a>
-                  </div>
-                  <Link href="/blog-details" className="post-title h4 mb-4">That will help you get 1% better
-                    every day</Link>
-                  <p className="mb-4">Each demo built with Teba will look different. You can customize almost
-                    anything in appearance of your website with only a few clicks.</p>
-                  <Link href="/blog-details" className="btn btn-link">
-                    <span>Read more <i className="ti ti-arrow-up-right"></i></span>
-                    <span>Read more <i className="ti ti-arrow-up-right"></i></span>
+              {filteredPosts.length === 0 ? (
+                <div className="text-center py-5 border rounded-4 p-4">
+                  <h4 className="mb-3">No matching articles found</h4>
+                  <p className="mb-4">
+                    Try another keyword or clear the active filters to read all
+                    Elaf Technologies engineering posts.
+                  </p>
+                  <Link href="/blog" className="btn btn-primary">
+                    <span>
+                      View All Articles <i className="ti ti-arrow-up-right"></i>
+                    </span>
+                    <span>
+                      View All Articles <i className="ti ti-arrow-up-right"></i>
+                    </span>
                   </Link>
                 </div>
-              </div>
-
-              {/* <!-- Blog Card --> */}
-              <div className="blog-card style-two fadeInUp" data-delay="0.6">
-                <div className="blog-img">
-                  <img src="/assets/img/bg-img/97.jpg" alt="" />
-                </div>
-                <div className="blog-body">
-                  <div className="blog-meta mb-2">
-                    <a href="#" className="post-category">Knowledge</a>
-                    <span className="dot"></span>
-                    <a className="post-date" href="#">27 May, 2025</a>
-                  </div>
-                  <Link href="/blog-details" className="post-title h4 mb-4">Keep Your Business Ensure High Safe
-                    Availability</Link>
-                  <p className="mb-4">Each demo built with Teba will look different. You can customize almost
-                    anything in appearance of your website with only a few clicks.</p>
-                  <Link href="/blog-details" className="btn btn-link">
-                    <span>Read more <i className="ti ti-arrow-up-right"></i></span>
-                    <span>Read more <i className="ti ti-arrow-up-right"></i></span>
-                  </Link>
-                </div>
-              </div>
-
-              {/* <!-- Blog Card --> */}
-              <div className="blog-card style-two fadeInUp" data-delay="0.7">
-                <div className="blog-img">
-                  <img src="/assets/img/bg-img/98.jpg" alt="" />
-                </div>
-                <div className="blog-body">
-                  <div className="blog-meta mb-2">
-                    <a href="#" className="post-category">Knowledge</a>
-                    <span className="dot"></span>
-                    <a className="post-date" href="#">27 May, 2025</a>
-                  </div>
-                  <Link href="/blog-details" className="post-title h4 mb-4">Tackling the Changes of Retell
-                    Industry</Link>
-                  <p className="mb-4">Each demo built with Teba will look different. You can customize almost
-                    anything in appearance of your website with only a few clicks.</p>
-                  <Link href="/blog-details" className="btn btn-link">
-                    <span>Read more <i className="ti ti-arrow-up-right"></i></span>
-                    <span>Read more <i className="ti ti-arrow-up-right"></i></span>
-                  </Link>
-                </div>
-              </div>
-
-              {/* <!-- Divider --> */}
-              <div className="divider-sm"></div>
-
-              {/* <!-- Pagination --> */}
-              <ul className="startix-pagination list-unstyled">
-                <li className="active"><a href="#">1</a></li>
-                <li><a href="#">2</a></li>
-                <li><a href="#">3</a></li>
-                <li><a href="#"><i className="ti ti-chevron-right"></i></a></li>
-              </ul>
+              ) : (
+                filteredPosts.map((post, idx) => (
+                  <article
+                    key={post.id}
+                    className="blog-card style-two fadeInUp"
+                    data-delay={0.3 + idx * 0.1}
+                  >
+                    <div className="blog-img">
+                      <Link href={`/blog-details?slug=${post.slug}` as any}>
+                        <Image
+                          src={post.image}
+                          alt={post.title}
+                          width={1200}
+                          height={675}
+                          priority={idx < 2}
+                          style={{
+                            width: "100%",
+                            height: "360px",
+                            objectFit: "cover",
+                          }}
+                        />
+                      </Link>
+                    </div>
+                    <div className="blog-body">
+                      <div className="blog-meta flex-wrap mb-3">
+                        <Link
+                          href={`/blog?category=${encodeURIComponent(post.category)}` as any}
+                          className="post-category fw-semibold"
+                          style={{ color: "#026CB6" }}
+                        >
+                          {post.category}
+                        </Link>
+                        <span className="dot"></span>
+                        <span className="post-date">{post.date}</span>
+                        <span className="dot"></span>
+                        <span className="post-date">{post.readTime}</span>
+                        <span className="dot"></span>
+                        <span className="post-date">By {post.author}</span>
+                      </div>
+                      <Link
+                        href={`/blog-details?slug=${post.slug}` as any}
+                        className="post-title h4 mb-3"
+                      >
+                        {post.title}
+                      </Link>
+                      <p className="mb-4">{post.excerpt}</p>
+                      <Link
+                        href={`/blog-details?slug=${post.slug}` as any}
+                        className="btn btn-link"
+                      >
+                        <span>
+                          Read Article <i className="ti ti-arrow-up-right"></i>
+                        </span>
+                        <span>
+                          Read Article <i className="ti ti-arrow-up-right"></i>
+                        </span>
+                      </Link>
+                    </div>
+                  </article>
+                ))
+              )}
             </div>
           </div>
 
           <div className="col-12 col-md-5 col-lg-4">
-            <div className="d-flex flex-column gap-5">
-              {/* <!-- Widget --> */}
-              <div className="widget-card">
-                <h4 className="h4 widget-title">Search Here</h4>
-
-                {/* <!-- Form --> */}
-                <form action="#" method="get">
-                  <input type="search" placeholder="Search..." className="form-control" />
-                  <button type="submit">
-                    <i className="ti ti-search"></i>
-                  </button>
-                </form>
-              </div>
-
-              {/* <!-- Widget --> */}
-              <div className="widget-card">
-                <h4 className="h4 widget-title">Categories</h4>
-
-                <ul className="blog-list style-two">
-                  <li>
-                    <Link href="/blog-grid">
-                      Technology
-                      <span>(03)</span>
-                    </Link>
-                  </li>
-                  <li>
-                    <Link href="/blog-grid">
-                      Apps Development
-                      <span>(01)</span>
-                    </Link>
-                  </li>
-                  <li>
-                    <Link href="/blog-grid">
-                      Business
-                      <span>(05)</span>
-                    </Link>
-                  </li>
-                  <li>
-                    <Link href="/blog-grid">
-                      Social Marketing
-                      <span>(02)</span>
-                    </Link>
-                  </li>
-                  <li>
-                    <Link href="/blog-grid">
-                      Business Intelligencece
-                      <span>(04)</span>
-                    </Link>
-                  </li>
-                </ul>
-              </div>
-
-              {/* <!-- Widget --> */}
-              <div className="widget-card">
-                <h4 className="h4 widget-title">Recent Posts</h4>
-
-                <div className="d-flex flex-column gap-4">
-                  {/* <!-- Widget Post --> */}
-                  <div className="widget-blog">
-                    <div className="blog-thumbnail">
-                      <img src="/assets/img/bg-img/93.jpg" alt="" />
-                    </div>
-                    <div className="blog-content">
-                      <Link href="/blog-details" className="post-title mb-2">How to keep with SAAS trends in
-                        2025</Link>
-                      <a href="#" className="post-date">26 June 2025</a>
-                    </div>
-                  </div>
-
-                  {/* <!-- Widget Post --> */}
-                  <div className="widget-blog">
-                    <div className="blog-thumbnail">
-                      <img src="/assets/img/bg-img/94.jpg" alt="" />
-                    </div>
-                    <div className="blog-content">
-                      <Link href="/blog-details" className="post-title mb-2">Keep Your Business Safe Ensure
-                        High Availability</Link>
-                      <a href="#" className="post-date">26 June 2025</a>
-                    </div>
-                  </div>
-
-                  {/* <!-- Widget Post --> */}
-                  <div className="widget-blog">
-                    <div className="blog-thumbnail">
-                      <img src="/assets/img/bg-img/95.jpg" alt="" />
-                    </div>
-                    <div className="blog-content">
-                      <Link href="/blog-details" className="post-title mb-2">Tackling the Changes of Retell
-                        Industry</Link>
-                      <a href="#" className="post-date">26 June 2025</a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              {/* <!-- Widget --> */}
-              <div className="widget-card">
-                <h4 className="h4 widget-title">Tags</h4>
-
-                {/* <!-- Tag List --> */}
-                <ul className="tag-list list-unstyled">
-                  <li><a href="#">Brand</a></li>
-                  <li><a href="#">Business</a></li>
-                  <li><a href="#">Development</a></li>
-                  <li><a href="#">Marketing</a></li>
-                  <li><a href="#">SaaS</a></li>
-                  <li><a href="#">Technology</a></li>
-                  <li><a href="#">Startup</a></li>
-                  <li><a href="#">Services</a></li>
-                </ul>
-              </div>
-            </div>
+            <BlogSidebar
+              activeCategory={activeCategory}
+              activeTag={activeTag}
+              initialQuery={searchParams.get("q") || ""}
+            />
           </div>
         </div>
       </div>
 
-      {/* <!-- Divider --> */}
+      {/* Divider */}
       <div className="divider"></div>
     </div>
-  )
+  );
 }

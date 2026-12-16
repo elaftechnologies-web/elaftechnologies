@@ -1,24 +1,25 @@
-"use client";
-
+import { Suspense } from "react";
 import Breadcrumb from "@/common/Breadcrumb";
-import HeaderOne from "@/layouts/headers/HeaderOne";
+import HeaderFive from "@/layouts/headers/HeaderFive";
 import Wrapper from "@/layouts/Wrapper";
-import CtaHomeOne from "../homes/home-1/CtaHomeOne";
-import FooterOne from "@/layouts/footers/FooterOne";
+import CtaHomeFive from "../homes/home-5/CtaHomeFive";
+import FooterFive from "@/layouts/footers/FooterFive";
 import ProjectsArea from "./ProjectsArea";
 
 export default function Projects() {
   return (
     <Wrapper>
-      <HeaderOne />
+      <HeaderFive />
       <div id="smooth-wrapper">
         <div id="smooth-content">
-          <Breadcrumb title="Projects" pageLink="Projects" />
-          <ProjectsArea />                           
-          <CtaHomeOne />
-          <FooterOne />
+          <Breadcrumb title="Software Hub" pageLink="Software Hub" />
+          <Suspense fallback={<div className="container py-5 text-center">Loading Software Hub...</div>}>
+            <ProjectsArea />
+          </Suspense>
+          <CtaHomeFive />
+          <FooterFive />
         </div>
       </div>
     </Wrapper>
-  )
+  );
 }

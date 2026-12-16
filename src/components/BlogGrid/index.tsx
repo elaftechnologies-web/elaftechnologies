@@ -1,25 +1,22 @@
-"use client";
-
 import Breadcrumb from "@/common/Breadcrumb";
-import HeaderOne from "@/layouts/headers/HeaderOne"; 
-import CtaHomeOne from "../homes/home-1/CtaHomeOne";
-import FooterOne from "@/layouts/footers/FooterOne"; 
-import BlogGridArea from "./BlogGridArea";
+import HeaderFive from "@/layouts/headers/HeaderFive";
 import Wrapper from "@/layouts/Wrapper";
+import CtaHomeFive from "../homes/home-5/CtaHomeFive";
+import FooterFive from "@/layouts/footers/FooterFive";
+import BlogGridArea from "./BlogGridArea";
 
-export default function BlogGrid () {
-  
+export default function BlogGrid() {
   return (
     <Wrapper>
-      <HeaderOne />
+      <HeaderFive />
       <div id="smooth-wrapper">
         <div id="smooth-content">
-          <Breadcrumb title="Blog Grid" pageLink="Blog Grid" />
+          <Breadcrumb title="Engineering Blog" pageLink="Blog Grid" />
           <BlogGridArea />
-          <CtaHomeOne />
-          <FooterOne />
+          <CtaHomeFive />
+          <FooterFive />
         </div>
       </div>
     </Wrapper>
-  )
+  );
 }

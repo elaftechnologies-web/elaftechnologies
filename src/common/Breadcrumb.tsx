@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useJarallax } from "@/hooks/useJarallax";
-import 'jarallax/dist/jarallax.css';
+import "jarallax/dist/jarallax.css";
 
 interface BreadcrumbProps {
   title?: string;
@@ -16,7 +16,7 @@ export default function Breadcrumb({ title, pageLink }: BreadcrumbProps) {
     <div
       className="breadcrumb-section bg-img jarallax"
       ref={jarallaxRef}
-      style={{ backgroundImage: "url(/assets/img/bg-img/86.jpg)" }}
+      style={{ backgroundImage: "url(/assets/img/elaf/breadcrumb-studio.jpg)" }}
     >
       <div className="container">
         {/* Breadcrumb Content */}
@@ -24,7 +24,9 @@ export default function Breadcrumb({ title, pageLink }: BreadcrumbProps) {
           <div className="divider"></div>
           <h2>{title}</h2>
           <ul className="list-unstyled">
-            <li><Link href="/home-1">Home</Link></li>
+            <li>
+              <Link href="/">Home</Link>
+            </li>
             <li>{pageLink}</li>
           </ul>
         </div>

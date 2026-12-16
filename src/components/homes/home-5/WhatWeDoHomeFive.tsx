@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState, useRef } from "react";
+import Image from "next/image";
 
 interface ProgressItem {
   id: number;
@@ -10,9 +11,9 @@ interface ProgressItem {
 }
 
 const progressData: ProgressItem[] = [
-  { id: 1, label: "Software Development", value: 80, delay: 0.8 },
-  { id: 2, label: "Data Integration", value: 87, delay: 1 },
-  { id: 3, label: "Analytics Success", value: 70, delay: 1.2 },
+  { id: 1, label: "Full-Stack Web & SaaS Delivery", value: 94, delay: 0.8 },
+  { id: 2, label: "Enterprise & B2B Portals", value: 89, delay: 1 },
+  { id: 3, label: "Cloud Architecture & QA Automation", value: 96, delay: 1.2 },
 ];
 
 export default function WhatWeDoHomeFive() {
@@ -85,11 +86,14 @@ export default function WhatWeDoHomeFive() {
       <div className="divider"></div>
 
       <div className="what-we-do-img">
-        <img
+        <Image
           ref={tiltRef}
-          className="tilt-image img-anim-left"
-          src="/assets/img/bg-img/80.png"
-          alt=""
+          className="tilt-image img-anim-left w-auto h-auto"
+          src="/assets/img/elaf/what-we-do.svg"
+          alt="Elaf Technologies engineering workflow and telemetry"
+          width={980}
+          height={650}
+          priority
           style={{ transformStyle: "preserve-3d", transition: "transform 0.2s ease" }}
         />
       </div>
@@ -102,12 +106,12 @@ export default function WhatWeDoHomeFive() {
                 What We Do
               </span>
               <h2 className="mb-4 fadeInUp" data-delay="0.5">
-                Smarter Insights. Better Business.
+                Engineering Built for Real-World Scale.
               </h2>
               <p className="mb-5 fadeInUp" data-delay="0.7">
-                Scale your software operations through a custom engineering team.
-                Meet the demand of your company's operations with a high-performing
-                nearshore team skilled.
+                At Elaf Technologies, every product starts with clear system
+                architecture, clean code ownership, and weekly staging releases
+                so your team sees measurable progress from sprint one.
               </p>
             </div>
 

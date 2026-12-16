@@ -1,7 +1,6 @@
-export const dynamic = "force-dynamic";
-
-import Projects from "@/components/Projects";
+import { redirect } from "next/navigation";
 
 export default function Page() {
-  return <Projects />;
+  redirect("/software-hub");
 }
+         

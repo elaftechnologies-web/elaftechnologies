@@ -394,13 +394,13 @@
         width: 100%;
         height: 12px;
         border-radius: 1rem;
-        background: rgba(255, 175, 1, 0.3);
+        background: rgba(251, 185, 17, 0.25);
         padding: 3px;
     }
 
     .progress-bar {
         border-radius: 1rem;
-        background: #FFAF01;
+        background: #FBB911;
     }
 
     .progress-info {
@@ -418,7 +418,7 @@
             transform: translateY(8px);
             
             path {
-                fill: #FFAF01;
+                fill: #FBB911;
             }
         }
 
@@ -433,17 +433,17 @@
         .progress-info {
             svg {
                 path {
-                    fill: #C700B1;
+                    fill: #026CB6;
                 }
             }
         }
 
         .progress {
-            background: rgba(199, 0, 177, 0.3);
+            background: rgba(2, 108, 182, 0.22);
         }
 
         .progress-bar {
-            background: #C700B1;
+            background: #026CB6;
         }
     }
 
@@ -451,17 +451,17 @@
         .progress-info {
             svg {
                 path {
-                    fill: #1352FC;
+                    fill: #071A40;
                 }
             }
         }
 
         .progress {
-            background: rgba(19, 82, 252, 0.3);
+            background: rgba(7, 26, 64, 0.20);
         }
 
         .progress-bar {
-            background: #1352FC;
+            background: #071A40;
         }
     }
 }

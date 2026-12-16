@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="saasBg" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EEF4FB"/>
+      <stop offset="100%" stop-color="#DCE8F8"/>
+    </linearGradient>
+    <radialGradient id="saasGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 120) rotate(135) scale(480 340)">
+      <stop offset="0%" stop-color="#026CB6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#026CB6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#saasBg)"/>
+  <rect width="1200" height="675" fill="url(#saasGlow)"/>
+
+  <!-- Background Window Layer (Tenant B) -->
+  <rect x="190" y="64" width="880" height="510" rx="22" fill="#FFFFFF" stroke="#CBD8EC" stroke-width="2" opacity="0.72"/>
+  <rect x="190" y="64" width="880" height="44" rx="22" fill="#E2ECF9"/>
+
+  <!-- Main Foreground SaaS Workspace -->
+  <rect x="110" y="106" width="920" height="505" rx="24" fill="#FFFFFF" stroke="#C7D7EE" stroke-width="2"/>
+  <!-- Top Bar -->
+  <rect x="110" y="106" width="920" height="56" rx="24" fill="#071A40"/>
+  <rect x="110" y="138" width="920" height="24" fill="#071A40"/>
+  <circle cx="148" cy="134" r="7" fill="#EF4444"/>
+  <circle cx="172" cy="134" r="7" fill="#FBB911"/>
+  <circle cx="196" cy="134" r="7" fill="#22C55E"/>
+  <rect x="330" y="120" width="380" height="28" rx="8" fill="#102C68"/>
+  <rect x="920" y="120" width="80" height="28" rx="14" fill="#026CB6"/>
+
+  <!-- Left Sidebar -->
+  <rect x="110" y="162" width="196" height="449" fill="#0B1F4A"/>
+  <rect x="132" y="192" width="152" height="38" rx="10" fill="#026CB6"/>
+  <rect x="150" y="206" width="94" height="10" rx="5" fill="#FFFFFF"/>
+  <rect x="132" y="248" width="152" height="32" rx="8" fill="#112A60"/>
+  <rect x="150" y="260" width="82" height="8" rx="4" fill="#93C5FD"/>
+  <rect x="150" y="302" width="102" height="8" rx="4" fill="#64748B"/>
+  <rect x="150" y="338" width="88" height="8" rx="4" fill="#64748B"/>
+  <rect x="150" y="374" width="96" height="8" rx="4" fill="#64748B"/>
+  <rect x="132" y="514" width="152" height="72" rx="14" fill="#122E69"/>
+  <circle cx="160" cy="550" r="14" fill="#FBB911"/>
+  <rect x="184" y="540" width="80" height="8" rx="4" fill="#FFFFFF"/>
+  <rect x="184" y="556" width="56" height="7" rx="3.5" fill="#94A3B8"/>
+
+  <!-- KPI Cards Row -->
+  <rect x="334" y="190" width="210" height="104" rx="16" fill="#F5F8FD" stroke="#DCE6F5" stroke-width="1.5"/>
+  <rect x="356" y="212" width="76" height="10" rx="5" fill="#94A3B8"/>
+  <rect x="356" y="236" width="118" height="20" rx="6" fill="#071A40"/>
+  <rect x="356" y="268" width="64" height="10" rx="5" fill="#22C55E"/>
+
+  <rect x="564" y="190" width="210" height="104" rx="16" fill="#F5F8FD" stroke="#DCE6F5" stroke-width="1.5"/>
+  <rect x="586" y="212" width="84" height="10" rx="5" fill="#94A3B8"/>
+  <rect x="586" y="236" width="108" height="20" rx="6" fill="#026CB6"/>
+  <rect x="586" y="268" width="72" height="10" rx="5" fill="#FBB911"/>
+
+  <rect x="794" y="190" width="210" height="104" rx="16" fill="#071A40"/>
+  <rect x="816" y="212" width="80" height="10" rx="5" fill="#93C5FD"/>
+  <rect x="816" y="236" width="126" height="20" rx="6" fill="#FFFFFF"/>
+  <rect x="816" y="268" width="68" height="10" rx="5" fill="#FBB911"/>
+
+  <!-- Analytics Bar Chart Card -->
+  <rect x="334" y="314" width="414" height="268" rx="18" fill="#F5F8FD" stroke="#DCE6F5" stroke-width="1.5"/>
+  <rect x="360" y="338" width="144" height="12" rx="6" fill="#071A40"/>
+  <rect x="646" y="334" width="76" height="22" rx="11" fill="#026CB6" fill-opacity="0.14"/>
+
+  <rect x="372" y="458" width="34" height="94" rx="8" fill="#C7DCF4"/>
+  <rect x="424" y="424" width="34" height="128" rx="8" fill="#026CB6"/>
+  <rect x="476" y="440" width="34" height="112" rx="8" fill="#C7DCF4"/>
+  <rect x="528" y="388" width="34" height="164" rx="8" fill="#071A40"/>
+  <rect x="580" y="410" width="34" height="142" rx="8" fill="#026CB6"/>
+  <rect x="632" y="372" width="34" height="180" rx="8" fill="#FBB911"/>
+  <rect x="684" y="402" width="34" height="150" rx="8" fill="#026CB6"/>
+
+  <!-- Floating RBAC / Security Card on Right -->
+  <rect x="770" y="314" width="318" height="268" rx="18" fill="#FFFFFF" stroke="#026CB6" stroke-width="2"/>
+  <rect x="794" y="338" width="44" height="44" rx="12" fill="#026CB6" fill-opacity="0.12"/>
+  <path d="M816 349 L828 354 V362 C828 369 823 374 816 377 C809 374 804 369 804 362 V354 L816 349 Z" fill="#026CB6"/>
+  <rect x="854" y="346" width="140" height="12" rx="6" fill="#071A40"/>
+  <rect x="854" y="366" width="96" height="8" rx="4" fill="#94A3B8"/>
+
+  <rect x="794" y="406" width="270" height="42" rx="10" fill="#F5F8FD"/>
+  <circle cx="816" cy="427" r="7" fill="#22C55E"/>
+  <rect x="836" y="422" width="150" height="10" rx="5" fill="#071A40"/>
+  <rect x="1014" y="421" width="34" height="12" rx="6" fill="#026CB6"/>
+
+  <rect x="794" y="460" width="270" height="42" rx="10" fill="#F5F8FD"/>
+  <circle cx="816" cy="481" r="7" fill="#026CB6"/>
+  <rect x="836" y="476" width="136" height="10" rx="5" fill="#071A40"/>
+  <rect x="1014" y="475" width="34" height="12" rx="6" fill="#FBB911"/>
+
+  <rect x="794" y="514" width="270" height="42" rx="10" fill="#F5F8FD"/>
+  <circle cx="816" cy="535" r="7" fill="#FBB911"/>
+  <rect x="836" y="530" width="164" height="10" rx="5" fill="#071A40"/>
+  <rect x="1014" y="529" width="34" height="12" rx="6" fill="#22C55E"/>
+</svg>
+

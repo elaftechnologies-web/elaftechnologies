@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" fill="none">
+  <rect width="160" height="160" rx="80" fill="#071A40"/>
+  <circle cx="80" cy="80" r="72" stroke="#FBB911" stroke-width="3" opacity="0.45"/>
+  <text x="80" y="92" font-family="Poppins, Arial, sans-serif" font-size="44" font-weight="700" fill="#FBB911" text-anchor="middle">DK</text>
+</svg>

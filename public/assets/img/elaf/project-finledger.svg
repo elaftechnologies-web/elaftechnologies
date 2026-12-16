@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1000" viewBox="0 0 840 1000" fill="none">
+  <rect width="840" height="1000" fill="#EAEFF6"/>
+  <rect x="44" y="90" width="752" height="820" rx="22" fill="#FFFFFF" stroke="#DCE3EE" stroke-width="2"/>
+  <!-- Top Browser Bar -->
+  <rect x="44" y="90" width="752" height="54" rx="22" fill="#071A40"/>
+  <rect x="44" y="122" width="752" height="22" fill="#071A40"/>
+  <circle cx="80" cy="117" r="7" fill="#EF4444" opacity="0.85"/>
+  <circle cx="104" cy="117" r="7" fill="#FBB911"/>
+  <circle cx="128" cy="117" r="7" fill="#22C55E" opacity="0.85"/>
+  <rect x="240" y="103" width="360" height="28" rx="8" fill="#0E285E"/>
+  <text x="420" y="122" font-family="Inter, Arial, sans-serif" font-size="13" fill="#CBD5E1" text-anchor="middle">app.finledger.io/treasury</text>
+
+  <!-- Sidebar -->
+  <rect x="44" y="144" width="176" height="766" fill="#0B1F49"/>
+  <rect x="66" y="176" width="132" height="36" rx="8" fill="#026CB6"/>
+  <text x="86" y="199" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Overview</text>
+  <text x="86" y="246" font-family="Inter, Arial, sans-serif" font-size="14" fill="#94A3B8">Ledgers</text>
+  <text x="86" y="286" font-family="Inter, Arial, sans-serif" font-size="14" fill="#94A3B8">Settlements</text>
+  <text x="86" y="326" font-family="Inter, Arial, sans-serif" font-size="14" fill="#94A3B8">FX Transfers</text>
+  <text x="86" y="366" font-family="Inter, Arial, sans-serif" font-size="14" fill="#94A3B8">Audit Trail</text>
+  <rect x="66" y="810" width="132" height="66" rx="12" fill="#122B61"/>
+  <text x="82" y="838" font-family="Inter, Arial, sans-serif" font-size="11" fill="#94A3B8">API Uptime</text>
+  <text x="82" y="860" font-family="Poppins, Arial, sans-serif" font-size="17" font-weight="700" fill="#FBB911">99.98%</text>
+
+  <!-- Main Content -->
+  <text x="252" y="196" font-family="Poppins, Arial, sans-serif" font-size="22" font-weight="700" fill="#071A40">Treasury &amp; Cash Flow</text>
+  <rect x="646" y="172" width="118" height="34" rx="8" fill="#F4F6FA" stroke="#DCE3EE"/>
+  <text x="705" y="194" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#071A40" text-anchor="middle">Q4 2025</text>
+
+  <!-- KPI Row -->
+  <rect x="252" y="228" width="244" height="114" rx="14" fill="#F4F6FA" stroke="#DCE3EE"/>
+  <text x="274" y="260" font-family="Inter, Arial, sans-serif" font-size="13" fill="#64748B">Net Operating Balance</text>
+  <text x="274" y="302" font-family="Poppins, Arial, sans-serif" font-size="28" font-weight="700" fill="#071A40">$1,482,910</text>
+  <rect x="274" y="314" width="76" height="20" rx="10" fill="rgba(2,108,182,0.14)"/>
+  <text x="312" y="328" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#026CB6" text-anchor="middle">+14.2% MoM</text>
+
+  <rect x="520" y="228" width="244" height="114" rx="14" fill="#F4F6FA" stroke="#DCE3EE"/>
+  <text x="542" y="260" font-family="Inter, Arial, sans-serif" font-size="13" fill="#64748B">Pending Settlements</text>
+  <text x="542" y="302" font-family="Poppins, Arial, sans-serif" font-size="28" font-weight="700" fill="#071A40">$94,350</text>
+  <rect x="542" y="314" width="84" height="20" rx="10" fill="rgba(251,185,17,0.22)"/>
+  <text x="584" y="328" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#9A6B00" text-anchor="middle">12 Batches</text>
+
+  <!-- Chart Card -->
+  <rect x="252" y="366" width="512" height="260" rx="16" fill="#FFFFFF" stroke="#DCE3EE"/>
+  <text x="278" y="402" font-family="Poppins, Arial, sans-serif" font-size="16" font-weight="600" fill="#071A40">Weekly Liquidity Trend</text>
+  <line x1="278" y1="440" x2="738" y2="440" stroke="#EEF2F6"/>
+  <line x1="278" y1="490" x2="738" y2="490" stroke="#EEF2F6"/>
+  <line x1="278" y1="540" x2="738" y2="540" stroke="#EEF2F6"/>
+  <line x1="278" y1="590" x2="738" y2="590" stroke="#EEF2F6"/>
+  <path d="M278 575 C340 555, 380 510, 440 520 C500 530, 540 460, 610 470 C665 478, 700 432, 738 422 L738 590 L278 590 Z" fill="#026CB6" opacity="0.12"/>
+  <path d="M278 575 C340 555, 380 510, 440 520 C500 530, 540 460, 610 470 C665 478, 700 432, 738 422" stroke="#026CB6" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="440" cy="520" r="6" fill="#FBB911" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="610" cy="470" r="6" fill="#FBB911" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="738" cy="422" r="7" fill="#071A40" stroke="#FFFFFF" stroke-width="2"/>
+
+  <!-- Ledger Rows -->
+  <rect x="252" y="650" width="512" height="228" rx="16" fill="#FFFFFF" stroke="#DCE3EE"/>
+  <text x="278" y="686" font-family="Poppins, Arial, sans-serif" font-size="16" font-weight="600" fill="#071A40">Recent Automated Payouts</text>
+  <rect x="278" y="708" width="460" height="44" rx="10" fill="#F4F6FA"/>
+  <text x="296" y="735" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B">INV-4092 · Nordic Freight Co.</text>
+  <text x="720" y="735" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#071A40" text-anchor="end">$28,400</text>
+  <rect x="278" y="762" width="460" height="44" rx="10" fill="#F4F6FA"/>
+  <text x="296" y="789" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B">INV-4091 · Meridian Labs</text>
+  <text x="720" y="789" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#026CB6" text-anchor="end">$16,750</text>
+  <rect x="278" y="816" width="460" height="44" rx="10" fill="#F4F6FA"/>
+  <text x="296" y="843" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B">INV-4088 · Harbor Retail Group</text>
+  <text x="720" y="843" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#071A40" text-anchor="end">$41,200</text>
+</svg>

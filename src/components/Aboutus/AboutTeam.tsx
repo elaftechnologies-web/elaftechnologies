@@ -1,27 +1,8 @@
-"use client";
+import { teamMembers } from "@/data/company-data";
 
-import { useState } from "react";
-
-const teamData = [
-  { name: "Miler Michel", role: "Front end Developer", img: "assets/img/bg-img/112.jpg" },
-  { name: "Brooklyn Simmons", role: "Founder & CCO", img: "assets/img/bg-img/113.jpg" },
-  { name: "Harry Brush", role: "Web Developer", img: "assets/img/bg-img/114.jpg" },
-  { name: "Mariana mia", role: "Founder & CCO", img: "assets/img/bg-img/115.jpg" },
-];
-
-export default function AboutTeam() { 
-  const [activeCards, setActiveCards] = useState<boolean[]>(teamData.map(() => false));
-
-  const toggleCard = (index: number) => {
-    setActiveCards(prev => {
-      const newState = [...prev];
-      newState[index] = !newState[index];
-      return newState;
-    });
-  };
-
+export default function AboutTeam() {
   return (
-    <section className="team-section bg-secondary">
+    <section className="team-section bg-secondary" id="team">
       <div className="divider"></div>
 
       <div className="container">
@@ -29,7 +10,11 @@ export default function AboutTeam() {
           <div className="col-12 col-sm-10 col-md-9 col-lg-8 col-xl-7 col-xxl-6">
             <div className="section-heading text-center">
               <span className="subtitle">Our Team</span>
-              <h2 className="mb-0">Our Expert Team is Always Ready to Help You</h2>
+              <h2 className="mb-3">Meet the Team at Elaf Technologies</h2>
+              <p className="mb-0">
+                Engineers, product leads, and specialists delivering practical
+                digital solutions that meet our clients&apos; business needs.
+              </p>
             </div>
           </div>
         </div>
@@ -39,43 +24,69 @@ export default function AboutTeam() {
 
       <div className="container">
         <div className="row g-4 justify-content-center">
-          {teamData.map((member, index) => (
-            <div key={index} className="col-12 col-sm-6 col-md-5 col-lg-4 col-xl-3">
-              <div className="team-card-three bg-white">
-                <div className="team-img">
-                  <img src={member.img} alt={member.name} />
-                  
-                  {/* Social Nav Trigger */}
-                  <button
-                    className={`social-nav-trigger ${activeCards[index] ? "active" : ""}`}
-                    onClick={() => toggleCard(index)}
-                  >
-                    <i className="ti ti-plus"></i>
-                    <i className="ti ti-minus"></i>
-                  </button>
-
-                  {/* Social Nav */}
-                  <div className="social-nav social-nav-three">
-                    {["linkedin", "x", "instagram"].map((platform, i, arr) => (
-                      <a
-                        key={platform}
-                        href="#"
-                        className={activeCards[index] ? "show" : ""}
-                        style={{ transitionDelay: activeCards[index] ? `${(arr.length - 1 - i) * 200}ms` : "0ms" }}
-                      >
-                        <i className={`ti ti-brand-${platform}`}></i>
-                      </a>
-                    ))}
+          {teamMembers.map((member, index) => {
+            const badgeBg =
+              index % 3 === 0 ? "#071A40" : index % 3 === 1 ? "#026CB6" : "#0E2554";
+            return (
+              <div
+                key={member.id}
+                className="col-12 col-sm-6 col-lg-4 col-xl-3"
+              >
+                <div
+                  className="bg-white rounded-4 p-4 h-100 d-flex flex-column"
+                  style={{
+                    border: "1px solid rgba(7, 26, 64, 0.12)",
+                    boxShadow: "0 12px 30px rgba(7, 26, 64, 0.04)",
+                  }}
+                >
+                  <div className="d-flex flex-column align-items-center text-center mb-3">
+                    <div
+                      className="mb-3"
+                      style={{
+                        width: "68px",
+                        height: "68px",
+                        borderRadius: "50%",
+                        backgroundColor: badgeBg,
+                        color: "#FFFFFF",
+                        display: "flex",
+                        alignItems: "center",
+                        justifyContent: "center",
+                        fontFamily: "var(--Font-Primary)",
+                        fontWeight: 700,
+                        fontSize: "20px",
+                        border: "3px solid rgba(251, 185, 17, 0.45)",
+                      }}
+                    >
+                      {member.initials}
+                    </div>
+                    <h5 className="mb-1" style={{ color: "#071A40" }}>
+                      {member.name}
+                    </h5>
+                    <span
+                      style={{
+                        color: "#026CB6",
+                        fontWeight: 600,
+                        fontSize: "13px",
+                      }}
+                    >
+                      {member.role}
+                    </span>
                   </div>
-                </div>
 
-                <div className="team-body">
-                  <h5>{member.name}</h5>
-                  <p className="mb-0">{member.role}</p>
+                  <p
+                    className="mb-0 text-center"
+                    style={{
+                      fontSize: "14px",
+                      lineHeight: 1.65,
+                      color: "var(--Text)",
+                    }}
+                  >
+                    {member.bio}
+                  </p>
                 </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </div>
 

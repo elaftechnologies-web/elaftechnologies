@@ -129,9 +129,9 @@ export default function AnimationProvider() {
           const split = new SplitText(el, { type: "chars", smartWrap: true });
           gsap.fromTo(
             split.chars,
-            { color: "#161616" },
+            { color: "#071530" },
             {
-              color: "#3147FF",
+              color: "#026CB6",
               stagger: 0.05,
               scrollTrigger: {
                 trigger: el,
