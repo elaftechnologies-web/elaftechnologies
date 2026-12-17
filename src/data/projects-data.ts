@@ -4,7 +4,9 @@ export interface ProjectItem {
   title: string;
   category:
     | "Healthcare & Labs"
-    | "Restaurant & Retail POS"
+    | "POS & Retail"
+    | "Distribution & ERP"
+    | "Education"
     | "Real Estate";
   categories: string;
   image: string;
@@ -58,6 +60,39 @@ const project_data: ProjectItem[] = [
   },
   {
     id: 2,
+    slug: "smh-hms-clinic-hospital",
+    title: "SMH-HMS — Small Hospital Management",
+    category: "Healthcare & Labs",
+    categories: "Healthcare & Labs",
+    image: "/assets/img/elaf/portal-smh-hms.jpg",
+    galleryImages: [
+      "/assets/img/elaf/portal-smh-hms.jpg",
+      "/assets/img/elaf/portal-hms.jpg",
+    ],
+    client: "Siddique Medical Hospital",
+    year: "2026",
+    timeline: "Production Portal",
+    liveUrl: "https://hms-one-three.vercel.app/",
+    summary:
+      "Focused Hospital Management Software built for small and mid-size hospitals covering reception, ward beds, appointments, and daily analytics.",
+    overview:
+      "SMH-HMS gives small and growing hospitals an approachable, lightweight digital portal to manage reception check-ins, inpatient beds, doctor appointments, and financial reporting without enterprise complexity.",
+    challenge:
+      "Smaller hospitals and medical centers need modern patient and bed tracking without heavy hardware requirements or complex multi-month onboarding.",
+    solution:
+      "We built a streamlined browser-based HMS portal tailored for fast reception workflows, ward occupancy monitoring, appointment scheduling, and daily revenue summaries.",
+    result:
+      "Enabled quick staff adoption, clearer ward and OPD visibility, and reliable digital records across shifts.",
+    deliverables: [
+      "Reception & Patient Check-In Portal",
+      "Ward & Bed Occupancy Tracking",
+      "Doctor Appointment Management",
+      "Daily Clinical & Billing Reports",
+    ],
+    techStack: ["Next.js", "TypeScript", "React", "PostgreSQL", "Vercel"],
+  },
+  {
+    id: 3,
     slug: "labsync-laboratory-lis",
     title: "LabSync — Laboratory Management System",
     category: "Healthcare & Labs",
@@ -90,11 +125,11 @@ const project_data: ProjectItem[] = [
     techStack: ["Next.js", "TypeScript", "React", "PostgreSQL", "Vercel"],
   },
   {
-    id: 3,
+    id: 4,
     slug: "dineflow-restaurant-pos",
     title: "DineFlow — Restaurant POS & Management",
-    category: "Restaurant & Retail POS",
-    categories: "Restaurant & Retail POS",
+    category: "POS & Retail",
+    categories: "POS & Retail",
     image: "/assets/img/elaf/portal-dineflow.jpg",
     galleryImages: [
       "/assets/img/elaf/portal-dineflow.jpg",
@@ -123,11 +158,11 @@ const project_data: ProjectItem[] = [
     techStack: ["Next.js", "TypeScript", "React", "PostgreSQL", "Vercel"],
   },
   {
-    id: 4,
+    id: 5,
     slug: "carrypos-cash-and-carry",
     title: "CarryPOS — Cash & Carry ERP",
-    category: "Restaurant & Retail POS",
-    categories: "Restaurant & Retail POS",
+    category: "POS & Retail",
+    categories: "POS & Retail",
     image: "/assets/img/elaf/portal-carrypos.jpg",
     galleryImages: [
       "/assets/img/elaf/portal-carrypos.jpg",
@@ -156,7 +191,106 @@ const project_data: ProjectItem[] = [
     techStack: ["Next.js", "TypeScript", "React", "PostgreSQL", "Vercel"],
   },
   {
-    id: 5,
+    id: 6,
+    slug: "hassanpos-computer-shop",
+    title: "HassanPOS — Computer Shop Management",
+    category: "POS & Retail",
+    categories: "POS & Retail",
+    image: "/assets/img/elaf/portal-computer-shop.jpg",
+    galleryImages: [
+      "/assets/img/elaf/portal-computer-shop.jpg",
+      "/assets/img/elaf/portal-carrypos.jpg",
+    ],
+    client: "Hassan Computer & Accessories",
+    year: "2026",
+    timeline: "Production Portal",
+    liveUrl: "https://computer-shop-orcin.vercel.app/dashboard",
+    summary:
+      "Dedicated Computer Shop POS and inventory dashboard for laptops, hardware components, accessories, invoicing, and sales tracking.",
+    overview:
+      "HassanPOS streamlines IT hardware and computer retail operations with real-time stock visibility across laptops, peripherals, and components alongside fast customer invoicing and margin analytics.",
+    challenge:
+      "Computer shops manage high-value serialized items, fast-moving accessories, and warranty-linked invoices where manual spreadsheets easily break down.",
+    solution:
+      "We engineered an intuitive retail dashboard combining catalog management, quick counter checkout, customer billing history, and daily profit/stock analytics.",
+    result:
+      "Simplified hardware inventory control, faster walk-in billing, and clear visibility into top-selling tech categories.",
+    deliverables: [
+      "IT Hardware & Accessory Inventory",
+      "Counter POS & Customer Invoicing",
+      "Sales & Stock Analytics Dashboard",
+      "Supplier & Purchase Tracking",
+    ],
+    techStack: ["Next.js", "TypeScript", "React", "PostgreSQL", "Vercel"],
+  },
+  {
+    id: 7,
+    slug: "bunyaadpro-bricks-distributor",
+    title: "BunyaadPro ERP — Bricks Distributor Hub",
+    category: "Distribution & ERP",
+    categories: "Distribution & ERP",
+    image: "/assets/img/elaf/portal-bricks-distributor.jpg",
+    galleryImages: [
+      "/assets/img/elaf/portal-bricks-distributor.jpg",
+      "/assets/img/elaf/portal-carrypos.jpg",
+    ],
+    client: "BunyaadPro Building Materials",
+    year: "2026",
+    timeline: "Production Portal",
+    liveUrl: "https://bricks-distributor-hub.vercel.app/",
+    summary:
+      "Building Material & Bricks Distribution ERP with Munshi login, truck dispatch tracking, brick grade stock, and digital khata ledgers.",
+    overview:
+      "BunyaadPro ERP digitizes brick kiln and building-material distribution workflows—tracking orders, truckloads, site deliveries, munshi operations, and contractor khata accounts in one portal.",
+    challenge:
+      "Bricks and construction supply distributors handle high-volume credit deliveries and site dispatches on paper slips, leading to billing disputes and lost receivables.",
+    solution:
+      "We built a domain-specific Munshi & Khata ERP suite covering brick grade inventory, delivery challans, fleet dispatch logs, and automated party balance ledgers.",
+    result:
+      "Eliminated manual register discrepancies and gave distributors instant visibility into daily dispatches and pending contractor balances.",
+    deliverables: [
+      "Munshi Portal & Role-Based Login",
+      "Brick Grade & Yard Stock Tracking",
+      "Truck Dispatch & Delivery Challans",
+      "Contractor & Supplier Khata Suite",
+    ],
+    techStack: ["Next.js", "TypeScript", "React", "PostgreSQL", "Vercel"],
+  },
+  {
+    id: 8,
+    slug: "smc-school-management",
+    title: "SMC — School & College Management",
+    category: "Education",
+    categories: "Education",
+    image: "/assets/img/elaf/portal-school-management.jpg",
+    galleryImages: [
+      "/assets/img/elaf/portal-school-management.jpg",
+      "/assets/img/elaf/hero-showcase.jpg",
+    ],
+    client: "Smart Model College",
+    year: "2026",
+    timeline: "Production Portal",
+    liveUrl: "https://smc-demo-neon.vercel.app/",
+    summary:
+      "Complete School & College Management portal for student admissions, attendance, fee vouchers, timetables, and academic reporting.",
+    overview:
+      "SMC brings school administrators, teachers, and finance desks together in a single digital campus portal covering admissions, class attendance, fee collection, and academic performance.",
+    challenge:
+      "Schools and colleges managing attendance registers, monthly fee challans, and exam records manually face recurring administrative delays and parent communication gaps.",
+    solution:
+      "We built an all-in-one School Management web portal with centralized student profiles, daily attendance tracking, automated fee ledger management, and campus analytics.",
+    result:
+      "Reduced administrative paperwork, accelerated fee reconciliation, and gave leadership real-time visibility across classes and enrollments.",
+    deliverables: [
+      "Student Admissions & Class Directory",
+      "Attendance & Academic Scheduling",
+      "Fee Vouchers & Dues Management",
+      "Principal & Admin Analytics Portal",
+    ],
+    techStack: ["Next.js", "TypeScript", "React", "PostgreSQL", "Vercel"],
+  },
+  {
+    id: 9,
     slug: "alder-key-real-estate",
     title: "Alder & Key — Property Management Portal",
     category: "Real Estate",
