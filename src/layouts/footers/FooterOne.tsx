@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import { companyInfo } from "@/data/company-data";
 
 export default function FooterOne() {
   return (
@@ -20,16 +21,13 @@ export default function FooterOne() {
                 of your website with only a few.</p>
               {/* <!-- Social Nav --> */}
               <div className="social-nav">
-                <a href="#">
-                  <i className="ti ti-brand-facebook"></i>
-                </a>
-                <a href="#">
+                <a href={companyInfo.socialLinks.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn">
                   <i className="ti ti-brand-linkedin"></i>
                 </a>
-                <a href="#">
-                  <i className="ti ti-brand-x"></i>
+                <a href={companyInfo.socialLinks.github} target="_blank" rel="noreferrer" aria-label="GitHub">
+                  <i className="ti ti-brand-github"></i>
                 </a>
-                <a href="#">
+                <a href={companyInfo.socialLinks.instagram} target="_blank" rel="noreferrer" aria-label="Instagram">
                   <i className="ti ti-brand-instagram"></i>
                 </a>
               </div>

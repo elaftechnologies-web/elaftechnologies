@@ -42,13 +42,9 @@ export default function ContactArea() {
                 <hr />
 
                 <div className="contact-sm-card">
-                  <h4 className="mb-3">Mail / Website</h4>
+                  <h4 className="mb-3">Email Address</h4>
                   <p>
-                    <a
-                      href={companyInfo.emailHref}
-                      target="_blank"
-                      rel="noreferrer"
-                    >
+                    <a href={companyInfo.emailHref}>
                       {companyInfo.email}
                     </a>
                   </p>
@@ -62,7 +58,7 @@ export default function ContactArea() {
                   {/* Social Navigation */}
                   <div className="social-nav">
                     <a
-                      href="https://www.linkedin.com"
+                      href={companyInfo.socialLinks.linkedin}
                       target="_blank"
                       rel="noreferrer"
                       aria-label="LinkedIn"
@@ -70,7 +66,7 @@ export default function ContactArea() {
                       <i className="ti ti-brand-linkedin"></i>
                     </a>
                     <a
-                      href="https://github.com"
+                      href={companyInfo.socialLinks.github}
                       target="_blank"
                       rel="noreferrer"
                       aria-label="GitHub"
@@ -78,15 +74,7 @@ export default function ContactArea() {
                       <i className="ti ti-brand-github"></i>
                     </a>
                     <a
-                      href="https://x.com"
-                      target="_blank"
-                      rel="noreferrer"
-                      aria-label="X"
-                    >
-                      <i className="ti ti-brand-x"></i>
-                    </a>
-                    <a
-                      href="https://www.instagram.com"
+                      href={companyInfo.socialLinks.instagram}
                       target="_blank"
                       rel="noreferrer"
                       aria-label="Instagram"

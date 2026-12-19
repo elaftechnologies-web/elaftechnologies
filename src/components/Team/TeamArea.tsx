@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import { companyInfo } from "@/data/company-data";
 
 type TeamMember = {
   id: number;
@@ -52,10 +53,17 @@ export default function TeamArea() {
 
                   {/* Social Nav */}
                   <div className="social-nav social-nav-three">
-                    {["linkedin", "x", "instagram"].map((platform, index) => (
+                    {[
+                      { platform: "linkedin", href: companyInfo.socialLinks.linkedin, label: "LinkedIn" },
+                      { platform: "github", href: companyInfo.socialLinks.github, label: "GitHub" },
+                      { platform: "instagram", href: companyInfo.socialLinks.instagram, label: "Instagram" },
+                    ].map(({ platform, href, label }, index) => (
                       <a
                         key={platform}
-                        href="#"
+                        href={href}
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label={label}
                         className={`${
                           activeId === member.id ? "show" : ""
                         }`}
