@@ -74,11 +74,17 @@ html[data-theme="five"] {
     --Background: #050F26;
 }
 
-body,
 html {
     color: var(--Text);
     scroll-behavior: smooth;
-    overflow-x: hidden;
+    overflow-x: clip;
+    padding: 0 !important;
+    font-family: var(--Font-Secondary);
+}
+
+body {
+    color: var(--Text);
+    overflow-x: clip;
     padding: 0 !important;
     font-family: var(--Font-Secondary);
 }
