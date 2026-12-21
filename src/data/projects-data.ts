@@ -72,7 +72,7 @@ const project_data: ProjectItem[] = [
     client: "Siddique Medical Hospital",
     year: "2026",
     timeline: "Production Portal",
-    liveUrl: "https://hms-one-three.vercel.app/",
+    liveUrl: "https://smh-hms-demo.vercel.app/",
     summary:
       "Focused Hospital Management Software built for small and mid-size hospitals covering reception, ward beds, appointments, and daily analytics.",
     overview:
