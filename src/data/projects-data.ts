@@ -322,6 +322,39 @@ const project_data: ProjectItem[] = [
     ],
     techStack: ["Next.js", "TypeScript", "React", "PostgreSQL", "Vercel"],
   },
+  {
+    id: 10,
+    slug: "hisabkit-pos-software",
+    title: "HisabKit — POS & ERP Software",
+    category: "POS & Retail",
+    categories: "POS & Retail",
+    image: "/assets/img/elaf/portal-hisabkit.jpg",
+    galleryImages: [
+      "/assets/img/elaf/portal-hisabkit.jpg",
+      "/assets/img/elaf/portal-carrypos.jpg",
+    ],
+    client: "HisabKit Retail & ERP",
+    year: "2026",
+    timeline: "Production Portal",
+    liveUrl: "https://rtc-erp.vercel.app/",
+    summary:
+      "Modern Point of Sale (POS) and ERP software for fast barcode billing, inventory control, thermal receipt printing, and business accounting.",
+    overview:
+      "HisabKit POS Software simplifies daily retail and wholesale operations with an intuitive counter checkout interface, real-time stock tracking, thermal receipt printing, and live sales analytics.",
+    challenge:
+      "Retailers and growing businesses struggle with manual registers and disconnected billing tools that slow down checkout and obscure daily profit.",
+    solution:
+      "We engineered a responsive, high-speed POS and ERP web portal featuring barcode-ready billing, automated inventory updates, customer ledgers, and visual sales reporting.",
+    result:
+      "Faster counter checkout, accurate real-time stock visibility, and effortless daily business accounting.",
+    deliverables: [
+      "Barcode & Quick-Search POS Billing",
+      "Real-Time Inventory & Stock Control",
+      "Thermal Receipt Printing & Invoicing",
+      "Sales, Expense & Profit Analytics",
+    ],
+    techStack: ["Next.js", "TypeScript", "React", "PostgreSQL", "Vercel"],
+  },
 ];
 
 export default project_data;

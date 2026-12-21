@@ -32,7 +32,7 @@ export const companyInfo = {
     github: "https://github.com/elaftechnologies-web",
     instagram: "https://www.instagram.com/elaftechnologies786/",
   },
-  phone: "+92 300 123 4567",
+  phone: "+923131432082",
   addressLine1: "House No. 12, Block 8, New Civil Line",
   addressLine2: "Behind State Bank of Pakistan",
   fullAddress:
