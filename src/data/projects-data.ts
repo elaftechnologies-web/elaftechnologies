@@ -355,6 +355,303 @@ const project_data: ProjectItem[] = [
     ],
     techStack: ["Next.js", "TypeScript", "React", "PostgreSQL", "Vercel"],
   },
+  {
+    id: 11,
+    slug: "bakeflow-pos-software",
+    title: "BakeFlow — Bakery POS & Production",
+    category: "POS & Retail",
+    categories: "POS & Retail",
+    image: "/assets/img/elaf/portal-bakeflow.jpg",
+    galleryImages: [
+      "/assets/img/elaf/portal-bakeflow.jpg",
+      "/assets/img/elaf/portal-carrypos.jpg",
+    ],
+    client: "BakeFlow Bakery & Confectionery",
+    year: "2026",
+    timeline: "Production Portal",
+    liveUrl: "https://bakery-one-delta.vercel.app/",
+    summary:
+      "Dedicated Bakery POS and production tracking software for custom cake orders, batch production, counter billing, and thermal receipts.",
+    overview:
+      "BakeFlow streamlines bakery and confectionery operations by connecting kitchen production batches with fast counter billing and order tracking.",
+    challenge:
+      "Bakeries juggle custom cake orders, daily fresh batch production, and fast counter checkouts where manual slips cause missed orders.",
+    solution:
+      "We built a visual Bakery POS with live production status tracking, quick item billing, and thermal receipt printing.",
+    result:
+      "Smooth kitchen-to-counter coordination, faster checkout, and zero missed custom orders.",
+    deliverables: [
+      "Visual Bakery Counter POS",
+      "Production & Batch Status Tracking",
+      "Custom Cake & Order Management",
+      "Thermal Receipt Printing",
+    ],
+    techStack: ["Next.js", "TypeScript", "React", "PostgreSQL", "Vercel"],
+  },
+  {
+    id: 12,
+    slug: "stepup-pos-software",
+    title: "StepUp — Footwear & Shoe Store POS",
+    category: "POS & Retail",
+    categories: "POS & Retail",
+    image: "/assets/img/elaf/portal-stepup.jpg",
+    galleryImages: [
+      "/assets/img/elaf/portal-stepup.jpg",
+      "/assets/img/elaf/portal-carrypos.jpg",
+    ],
+    client: "StepUp Footwear",
+    year: "2026",
+    timeline: "Production Portal",
+    liveUrl: "https://stepup-roan.vercel.app/",
+    summary:
+      "Footwear and shoe store POS with size-wise stock management, color variants, barcode billing, and sales analytics.",
+    overview:
+      "StepUp POS is tailored for shoe retailers to track inventory by size and color variant while delivering fast counter billing.",
+    challenge:
+      "Shoe stores manage dozens of size and color combinations per article, making manual stock counts and exchanges error-prone.",
+    solution:
+      "We created a size-matrix POS interface with instant variant lookup, barcode scanning, and real-time stock updates.",
+    result:
+      "Accurate size-level inventory visibility and faster customer checkouts.",
+    deliverables: [
+      "Size & Color Variant Inventory",
+      "Barcode & Quick Counter Billing",
+      "Stock Alerts & Reorder Tracking",
+      "Daily Sales & Profit Reports",
+    ],
+    techStack: ["Next.js", "TypeScript", "React", "PostgreSQL", "Vercel"],
+  },
+  {
+    id: 13,
+    slug: "rtc-erp-auto-parts-workshop",
+    title: "RTC ERP — Auto Parts & Workshop",
+    category: "Distribution & ERP",
+    categories: "Distribution & ERP",
+    image: "/assets/img/elaf/portal-auto-parts.jpg",
+    galleryImages: [
+      "/assets/img/elaf/portal-auto-parts.jpg",
+      "/assets/img/elaf/portal-hisabkit.jpg",
+    ],
+    client: "RTC Auto Parts & Workshop",
+    year: "2026",
+    timeline: "Production Portal",
+    liveUrl: "https://rtc-erp.vercel.app/",
+    summary:
+      "Auto parts inventory and workshop job card ERP for tracking spare parts, service bays, mechanic jobs, and customer billing.",
+    overview:
+      "RTC ERP Auto Parts & Workshop unifies spare parts stock control with workshop job cards, service history, and invoicing.",
+    challenge:
+      "Auto workshops and parts dealers struggle to link spare parts issued to specific vehicle job cards and customer accounts.",
+    solution:
+      "We delivered an integrated parts inventory and job card ERP with barcode billing and service status tracking.",
+    result:
+      "Eliminated parts leakage and streamlined workshop billing from job intake to delivery.",
+    deliverables: [
+      "Auto Parts Inventory & Barcode Lookup",
+      "Workshop Job Cards & Service Tracking",
+      "Customer & Fleet Billing",
+      "Supplier & Purchase Management",
+    ],
+    techStack: ["Next.js", "TypeScript", "React", "PostgreSQL", "Vercel"],
+  },
+  {
+    id: 14,
+    slug: "rtc-erp-super-mart",
+    title: "RTC ERP — Super Mart POS",
+    category: "POS & Retail",
+    categories: "POS & Retail",
+    image: "/assets/img/elaf/portal-super-mart.jpg",
+    galleryImages: [
+      "/assets/img/elaf/portal-super-mart.jpg",
+      "/assets/img/elaf/portal-hisabkit.jpg",
+    ],
+    client: "RTC Super Mart",
+    year: "2026",
+    timeline: "Production Portal",
+    liveUrl: "https://rtc-erp.vercel.app/",
+    summary:
+      "High-speed Super Mart POS and ERP for barcode checkout, aisle stock management, expiry alerts, and multi-counter billing.",
+    overview:
+      "RTC ERP Super Mart powers grocery stores and supermarkets with rapid barcode scanning, automated stock deduction, and daily financial summaries.",
+    challenge:
+      "Supermarkets handle thousands of fast-moving SKUs where slow checkout queues and stockouts directly hurt revenue.",
+    solution:
+      "We engineered a high-speed browser POS with instant barcode lookup, thermal receipt printing, and live stock alerts.",
+    result:
+      "Faster checkout lanes and real-time visibility into fast-moving grocery inventory.",
+    deliverables: [
+      "High-Speed Barcode POS Billing",
+      "Grocery SKU & Stock Management",
+      "Thermal Receipt & Discount Rules",
+      "Daily Counter & Margin Reports",
+    ],
+    techStack: ["Next.js", "TypeScript", "React", "PostgreSQL", "Vercel"],
+  },
+  {
+    id: 15,
+    slug: "rtc-erp-mobile-electronics",
+    title: "RTC ERP — Mobile & Electronics",
+    category: "POS & Retail",
+    categories: "POS & Retail",
+    image: "/assets/img/elaf/portal-mobile-electronics.jpg",
+    galleryImages: [
+      "/assets/img/elaf/portal-mobile-electronics.jpg",
+      "/assets/img/elaf/portal-hisabkit.jpg",
+    ],
+    client: "RTC Mobile & Electronics",
+    year: "2026",
+    timeline: "Production Portal",
+    liveUrl: "https://rtc-erp.vercel.app/",
+    summary:
+      "Mobile and electronics shop ERP with IMEI/serial number tracking, warranty records, accessory billing, and customer ledgers.",
+    overview:
+      "RTC ERP Mobile & Electronics tracks serialized smartphones, gadgets, and accessories alongside warranty periods and counter sales.",
+    challenge:
+      "Mobile shops need accurate IMEI/serial number tracking for warranty claims and high-value stock audits.",
+    solution:
+      "We built a serial-number-aware POS and inventory system with warranty status tracking and instant customer invoicing.",
+    result:
+      "Zero serial-number discrepancies and effortless warranty verification at the counter.",
+    deliverables: [
+      "IMEI & Serial Number Tracking",
+      "Warranty & Claim Record Management",
+      "Accessory & Device POS Billing",
+      "Stock & Profit Analytics",
+    ],
+    techStack: ["Next.js", "TypeScript", "React", "PostgreSQL", "Vercel"],
+  },
+  {
+    id: 16,
+    slug: "rtc-erp-wholesale-distribution",
+    title: "RTC ERP — Wholesale & Distribution",
+    category: "Distribution & ERP",
+    categories: "Distribution & ERP",
+    image: "/assets/img/elaf/portal-wholesale.jpg",
+    galleryImages: [
+      "/assets/img/elaf/portal-wholesale.jpg",
+      "/assets/img/elaf/portal-hisabkit.jpg",
+    ],
+    client: "RTC Wholesale & Distribution",
+    year: "2026",
+    timeline: "Production Portal",
+    liveUrl: "https://rtc-erp.vercel.app/",
+    summary:
+      "Wholesale and distribution ERP for carton/piece unit conversions, bulk order dispatch, delivery challans, and party khata ledgers.",
+    overview:
+      "RTC ERP Wholesale & Distribution manages bulk orders, multi-unit stock (cartons and pieces), and credit recovery for distributors.",
+    challenge:
+      "Wholesalers deal with mixed carton/piece pricing, credit parties, and dispatch tracking that break down in manual registers.",
+    solution:
+      "We created a wholesale order and dispatch ERP with automatic unit conversion, delivery challans, and party khata ledgers.",
+    result:
+      "Accurate bulk inventory control and faster credit ledger reconciliation.",
+    deliverables: [
+      "Carton & Piece Unit Management",
+      "Wholesale Order & Dispatch Tracking",
+      "Party Khata & Credit Ledgers",
+      "Route & Delivery Challans",
+    ],
+    techStack: ["Next.js", "TypeScript", "React", "PostgreSQL", "Vercel"],
+  },
+  {
+    id: 17,
+    slug: "rtc-erp-garments-footwear",
+    title: "RTC ERP — Garments & Footwear",
+    category: "POS & Retail",
+    categories: "POS & Retail",
+    image: "/assets/img/elaf/portal-garments-footwear.jpg",
+    galleryImages: [
+      "/assets/img/elaf/portal-garments-footwear.jpg",
+      "/assets/img/elaf/portal-hisabkit.jpg",
+    ],
+    client: "RTC Garments & Footwear",
+    year: "2026",
+    timeline: "Production Portal",
+    liveUrl: "https://rtc-erp.vercel.app/",
+    summary:
+      "Apparel, garments, and footwear POS with size/color matrix inventory, barcode tagging, seasonal discounts, and counter billing.",
+    overview:
+      "RTC ERP Garments & Footwear helps fashion and apparel stores manage size/color variants, barcode tags, and fast counter sales.",
+    challenge:
+      "Garment retailers manage hundreds of articles across S–XXL sizes and multiple colors, making manual stock tracking slow.",
+    solution:
+      "We built a visual size-and-color matrix POS with barcode billing, exchange handling, and real-time stock reports.",
+    result:
+      "Streamlined variant inventory and faster checkout during peak shopping hours.",
+    deliverables: [
+      "Size & Color Matrix Inventory",
+      "Barcode Tagging & Counter POS",
+      "Returns & Exchange Handling",
+      "Category & Margin Analytics",
+    ],
+    techStack: ["Next.js", "TypeScript", "React", "PostgreSQL", "Vercel"],
+  },
+  {
+    id: 18,
+    slug: "clinic-management-system",
+    title: "Clinic Management — Patients & Appointments",
+    category: "Healthcare",
+    categories: "Healthcare",
+    image: "/assets/img/elaf/portal-clinic-management.jpg",
+    galleryImages: [
+      "/assets/img/elaf/portal-clinic-management.jpg",
+      "/assets/img/elaf/portal-hisabkit.jpg",
+    ],
+    client: "CarePoint Clinics",
+    year: "2026",
+    timeline: "Production Portal",
+    liveUrl: "https://rtc-erp.vercel.app/",
+    summary:
+      "Clinic management portal for patient records, appointment scheduling, doctor queues, prescriptions, and reception billing.",
+    overview:
+      "Clinic Management System digitizes reception desks with patient profiles, time-slot appointments, visit history, and fee receipts.",
+    challenge:
+      "Clinics relying on paper registers face appointment overlaps, lost patient histories, and slow reception check-ins.",
+    solution:
+      "We engineered a clean clinic portal with appointment calendars, patient record search, and instant reception billing.",
+    result:
+      "Organized daily doctor schedules and faster patient check-in and record retrieval.",
+    deliverables: [
+      "Patient Profiles & Visit History",
+      "Appointment & Queue Scheduling",
+      "Reception Billing & Receipts",
+      "Clinic Operations Dashboard",
+    ],
+    techStack: ["Next.js", "TypeScript", "React", "PostgreSQL", "Vercel"],
+  },
+  {
+    id: 19,
+    slug: "rtc-erp-hardware-sanitary",
+    title: "RTC ERP — Hardware & Sanitary",
+    category: "POS & Retail",
+    categories: "POS & Retail",
+    image: "/assets/img/elaf/portal-hardware-sanitary.jpg",
+    galleryImages: [
+      "/assets/img/elaf/portal-hardware-sanitary.jpg",
+      "/assets/img/elaf/portal-hisabkit.jpg",
+    ],
+    client: "RTC Hardware & Sanitary",
+    year: "2026",
+    timeline: "Production Portal",
+    liveUrl: "https://rtc-erp.vercel.app/",
+    summary:
+      "Hardware, plumbing, and sanitary store ERP for multi-unit inventory (pcs/sets/meters), contractor billing, and stock control.",
+    overview:
+      "RTC ERP Hardware & Sanitary manages thousands of fittings, pipes, and sanitaryware items with flexible unit billing and contractor ledgers.",
+    challenge:
+      "Hardware and sanitary stores sell items in mixed units (pieces, sets, feet, meters) alongside contractor credit accounts.",
+    solution:
+      "We delivered a unit-flexible POS and inventory ERP with quick item search, contractor khata ledgers, and stock alerts.",
+    result:
+      "Accurate multi-unit stock tracking and faster billing for walk-in and contractor orders.",
+    deliverables: [
+      "Multi-Unit Hardware & Sanitary Stock",
+      "Fast Counter & Contractor Billing",
+      "Supplier & Purchase Invoices",
+      "Digital Khata & Profit Reports",
+    ],
+    techStack: ["Next.js", "TypeScript", "React", "PostgreSQL", "Vercel"],
+  },
 ];
 
 export default project_data;
