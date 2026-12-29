@@ -590,8 +590,8 @@ const project_data: ProjectItem[] = [
     id: 18,
     slug: "clinic-management-system",
     title: "Clinic Management — Patients & Appointments",
-    category: "Healthcare",
-    categories: "Healthcare",
+    category: "Healthcare & Labs",
+    categories: "Healthcare & Labs",
     image: "/assets/img/elaf/portal-clinic-management.jpg",
     galleryImages: [
       "/assets/img/elaf/portal-clinic-management.jpg",
