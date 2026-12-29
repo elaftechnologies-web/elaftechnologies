@@ -62,6 +62,7 @@ export const teamMembers: TeamMember[] = [
     role: "Project Manager & Python/AI Engineer",
     bio: "Muhammad Danish is a Project Manager and Python/AI Engineer at Elaf Technologies. He leads development projects while building AI-powered applications and Python solutions that help businesses automate tasks and improve efficiency.",
   },
+
   {
     id: "areeba",
     initials: "AJ",
